@@ -3,7 +3,7 @@ import "@/app/globals.css"
 
 export const metadata: Metadata = {
   title: "Pocket Heist",
-  description: "Tiny missions. Big office mischief.",
+  description: "Big heists. Bigger brags.",
 }
 
 export default function RootLayout({

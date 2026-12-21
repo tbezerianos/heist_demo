@@ -11,11 +11,12 @@ export default function Home() {
         <h1>
           P<Clock8 className="logo" strokeWidth={2.75} />cket Heist
         </h1>
-        <div>Tiny missions. Big office mischief.</div>
+        <div className="font-semibold text-primary">
+          Big heists. Bigger brags.
+        </div>
         <p className="mt-4">
-          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
-          eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad
-          minim veniam, quis nostrud exercitation ullamco laboris.
+          Plan playful office heists, rally your crew and pull off the job.
+          Then brag about it until someone plans a bigger one.
         </p>
       </div>
     </div>

@@ -2,7 +2,7 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
-Pocket Heist ("Tiny missions. Big office mischief.") is the starter project for the Claude Code Masterclass. It is a Next.js App Router app that is still mostly a UI skeleton, with no authentication, data layer or API yet.
+Pocket Heist ("Big heists. Bigger brags.") is the starter project for the Claude Code Masterclass. It is a Next.js App Router app that is still mostly a UI skeleton, with no authentication, data layer or API yet.
 
 ## Commands
 
