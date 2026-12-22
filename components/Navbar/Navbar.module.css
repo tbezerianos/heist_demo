@@ -12,6 +12,18 @@
   @apply font-bold text-xl;
 }
 
+.createBtn {
+  @apply inline-flex items-center justify-center gap-2 h-10 pl-4 pr-4 rounded-[10px] font-semibold text-heading transition-opacity;
+  background-image: linear-gradient(to right, rgb(152 16 250), rgb(230 0 118));
+
+  &:hover {
+    @apply opacity-90;
+  }
+  &:focus-visible {
+    @apply outline-2 outline-offset-2 outline-primary;
+  }
+}
+
 svg.logo {
   display: inline-block;
 }
