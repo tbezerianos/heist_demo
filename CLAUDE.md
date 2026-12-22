@@ -46,7 +46,7 @@ The splash page at `/` is intended only to redirect (logged-in users to `/heists
 
 ## Git workflow
 
-- There is no remote and no `main` branch; `feature-abc` is the base branch.
+- `main` is the base branch. The remote is `origin` (https://github.com/tbezerianos/heist_demo.git).
 - Build each feature on its own `claude/feature/<slug>` branch created from the base, starting from a clean working tree.
 - Before committing, run `npx vitest run`, `npm run lint` and `npm run build`.
 - Commit only when asked. Keep unrelated changes in separate commits.
