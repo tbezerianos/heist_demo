@@ -33,7 +33,7 @@ feature_slug
 
 A git safe slug.
 Rules:
-Lowercase
+Lowercase  
 Kebab-case
 Only `a-z`, `0-9` and `-`
 Replace spaces and punctuation with `-`
