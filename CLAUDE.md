@@ -53,6 +53,6 @@ The splash page at `/` is intended only to redirect (logged-in users to `/heists
 - Commit messages use `<emoji> <type>: <description>` in the present tense, with a body explaining why. The allowed types are listed in `.claude/commands/commit-message.md`.
 - Merge a finished feature by switching to the base branch and running `git merge claude/feature/<slug>`.
 
-## checking documentation
+## Checking documentation
 
-- **importent:** Whne implementing any lib/framework-specific features,ALWAYS ccheck the appropriate lib/framework documentation using the Context7 MCP server before writuiing any code 
+- **Important:** When implementing any lib/framework-specific features, ALWAYS check the appropriate lib/framework documentation using the Context7 MCP server before writing any code.
